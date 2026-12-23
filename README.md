@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-The Google Knowledge Graph Search API allows developers to search for entities (people, places, things) in the Google Knowledge Graph and retrieve structured data about them in JSON-LD format conforming to schema.org standards. Results include names, descriptions, images, and detailed descriptions with relevance scoring.
+The Google Knowledge Graph Search API enables developers to query Google’s Knowledge Graph for entities such as people, places, organizations, and things. It returns structured JSON‑LD data that follows schema.org vocabularies, including entity names, descriptions, images, and relevance scores. The service supports rich metadata, multilingual results, and integrates with Google Cloud’s authentication mechanisms, allowing applications to enrich content, improve search relevance, and power knowledge‑driven features across web and mobile platforms.
 
 **Areas:** Entities · Google · Knowledge Graph · Linked Data · Schema.org · Semantic Search
 
@@ -72,9 +72,10 @@ The Google Knowledge Graph Search API allows developers to search for entities (
 
 Everything profiled for Google Knowledge Graph Search is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/google-knowledge-graph/](https://apis.io/providers/google-knowledge-graph/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
-- [Google Knowledge Graph Search Entities:search API](https://apis.io/apis/google-knowledge-graph/google-knowledge-graph-entities-search-api/) — The Entities:search API from Google Knowledge Graph Search — 1 operation(s) for entities:search.
+- [Google Knowledge Graph Search Knowledge Graph Entities API](https://apis.io/apis/google-knowledge-graph/google-knowledge-graph-entities-api/) — The Knowledge Graph Entities API from Google Knowledge Graph Search — 1 operation(s) for knowledge graph entities.
+- [Google Knowledge Graph Search Entities:search API](https://apis.io/apis/google-knowledge-graph/google-knowledge-graph-entities-search-api/) — The Entities:search API from Google Knowledge Graph Search, for entities:search.
 
 ### Published properties
 
@@ -84,19 +85,21 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Google Knowledge Graph Agentic Access](https://apis.io/agentic-access/google-knowledge-graph/google-knowledge-graph-agentic-access/)
+- [Google Knowledge Graph Search Agentic Access](https://apis.io/agentic-access/google-knowledge-graph/google-knowledge-graph-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (2)
 
 The data models the API reads and writes.
 
 - [Google Knowledge Graph Entity](https://apis.io/schemas/google-knowledge-graph/Entity/)
+- [SearchResponse](https://apis.io/schemas/google-knowledge-graph/google-knowledge-graph-search-response/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [context Context](https://apis.io/jsonld/google-knowledge-graph/context/)
+- [Google Knowledge Graph Context](https://apis.io/jsonld/google-knowledge-graph/google-knowledge-graph-context/)
 
 #### Collections (3)
 
@@ -106,65 +109,73 @@ Postman and Open Collection request collections.
 - [Google Knowledge Graph Search API](https://apis.io/collections/google-knowledge-graph/open-openapi/)
 - [Google Knowledge Graph Search Entities:search API](https://apis.io/collections/google-knowledge-graph/postman-google-knowledge-graph-entities-search-api/)
 
-#### Governance rules (2)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Google Knowledge Graph Search Entities Api Overlay](https://apis.io/overlays/google-knowledge-graph/google-knowledge-graph-entities-api-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Google Knowledge Graph Search — jsonschema rules](https://apis.io/rules/google-knowledge-graph/google-knowledge-graph-jsonschema-spectral-rules/)
+- [Google Knowledge Graph Search API Rules](https://apis.io/rules/google-knowledge-graph/google-knowledge-graph-rules/)
 - [Google Knowledge Graph Search API Rules](https://apis.io/rules/google-knowledge-graph/google-knowledge-graph-spectral-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Google Knowledge Graph Authentication](https://apis.io/security/google-knowledge-graph/google-knowledge-graph-authentication/)
-- [Google Knowledge Graph Domain Security](https://apis.io/security/google-knowledge-graph/google-knowledge-graph-domain-security/)
-- [Google Knowledge Graph Vulnerability Disclosure](https://apis.io/security/google-knowledge-graph/google-knowledge-graph-vulnerability-disclosure/)
+- [Google Knowledge Graph Search Authentication](https://apis.io/security/google-knowledge-graph/google-knowledge-graph-authentication/)
+- [Google Knowledge Graph Search Domain Security](https://apis.io/security/google-knowledge-graph/google-knowledge-graph-domain-security/)
+- [Google Knowledge Graph Search Vulnerability Disclosure](https://apis.io/security/google-knowledge-graph/google-knowledge-graph-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Google Knowledge Graph Plans Pricing](https://apis.io/plans/google-knowledge-graph/google-knowledge-graph-plans-pricing/)
+- [Google Knowledge Graph Search Plans Pricing](https://apis.io/plans/google-knowledge-graph/google-knowledge-graph-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Google Knowledge Graph Rate Limits](https://apis.io/rate-limits/google-knowledge-graph/google-knowledge-graph-rate-limits/)
+- [Google Knowledge Graph Search Rate Limits](https://apis.io/rate-limits/google-knowledge-graph/google-knowledge-graph-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Google Knowledge Graph Finops](https://apis.io/finops/google-knowledge-graph/google-knowledge-graph-finops/)
+- [Google Knowledge Graph Search Finops](https://apis.io/finops/google-knowledge-graph/google-knowledge-graph-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.google.com/)
+- [Website](https://developers.google.com/knowledge-graph)
 - [Documentation](https://developers.google.com/knowledge-graph)
 - [Getting started](https://developers.google.com/knowledge-graph/how-tos/search-widget)
-- [Support](https://developers.google.com/knowledge-graph/support)
+- [Support](https://support.google.com/?utm_source=about&utm_medium=referral&utm_campaign=footer-link)
+- [Security](https://accounts.google.com/ServiceLogin?hl=en-US&continue=https://myaccount.google.com/intro/security)
 - [Terms of service](https://developers.google.com/terms)
 - [Privacy policy](https://policies.google.com/privacy)
 - [Status](https://status.cloud.google.com/)
 
 ## API Evangelist rating
 
-**Kin Score 43.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 55.6** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 56.3 |
-| Contract governance | 13.6 |
-| Operational transparency | 34.2 |
-| Developer ergonomics | 44.0 |
-| Access clarity | 28.9 |
+| Discoverability | 83.9 |
+| Contract quality | 71.5 |
+| Contract governance | 22.0 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 61.4 |
+| Access clarity | 40.4 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 34.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -172,23 +183,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | na |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
+| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
-| Rate Limit Signal | derived (partial credit) |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | na |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
